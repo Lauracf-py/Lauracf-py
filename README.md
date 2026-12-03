@@ -13,11 +13,11 @@ I connect data, technology and business goals to deliver practical solutions and
 
 ## 🛠 Technical Skills
 
-- **Data Visualization:** Power BI, Tableau
+- **Data Visualization BI:** Power BI, Tableau
 - **Programming:** Python, SQL   
 - **Data Analysis:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn, XGBoost, LightGBM
-- **Data Visualization:** Matplotlib, Seaborn 
+- **Machine Learning:** XGBoost, LightGBM, CatBoost, PyTorch, SHAP y SciPy/scikit-learn
+- **Data Visualization Py:** Matplotlib, Seaborn 
 - **Databases:** PostgreSQL, SQLite  
 - **Tools:** Git, GitHub, Jupyter Notebook, VS Code, Power Automate
 
