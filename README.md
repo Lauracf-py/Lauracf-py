@@ -1,7 +1,8 @@
 ## Hi there 👋
 
 # 👩‍💻 My name is Laura Casado
-Data Analyst | Data Business Analyst
+Data Analyst | Business Analyst 
+Exploring data science.
 
 ---
 
@@ -16,7 +17,7 @@ I connect data, technology and business goals to deliver practical solutions and
 - **Data Visualization BI:** Power BI, Tableau
 - **Programming:** Python, SQL   
 - **Data Analysis:** Pandas, NumPy
-- **Machine Learning:** XGBoost, LightGBM, CatBoost, PyTorch, SHAP y SciPy/scikit-learn
+- **Machine Learning:** XGBoost, LightGBM, CatBoost, PyTorch, SHAP
 - **Data Visualization Py:** Matplotlib, Seaborn 
 - **Databases:** PostgreSQL, SQLite  
 - **Tools:** Git, GitHub, Jupyter Notebook, VS Code, Power Automate
@@ -26,15 +27,15 @@ I connect data, technology and business goals to deliver practical solutions and
 ## 📂 Featured Projects
 
 ### 🔹 accidentes-trafico-madrid-ml
-Proyecto de ciencia de datos de principio a fin con datos abiertos del Ayuntamiento de Madrid: 
-ETL, comparación de modelos (XGBoost, LightGBM, CatBoost, Random Forest, MLP), interpretabilidad con SHAP y análisis de equidad.
+End-to-end data science project using open data from the Madrid City Council:
+ETL, model comparison (XGBoost, LightGBM, CatBoost, Random Forest, MLP), interpretability using SHAP, and fairness analysis.
 Python · scikit-learn · XGBoost · PyTorch · SHAP
 
 👉 https://github.com/Lauracf-py/accidentes-trafico-madrid-ml
 
 ---
 
-## 🌐 Contacto
+## 🌐 Contact
 
 - LinkedIn: www.linkedin.com/in/laura-casado-fernandez
 - Email: lauracasadofernandez@gmail.com  
