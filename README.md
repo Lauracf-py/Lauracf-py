@@ -25,37 +25,12 @@ I connect data, technology and business goals to deliver practical solutions and
 
 ## 📂 Featured Projects
 
-### 🔹 Customer Churn Prediction
-Modelo de clasificación para predecir abandono de clientes.  
-- Feature engineering y validación cruzada  
-- AUC: 0.89  
-- Stack: Python, XGBoost  
-👉 https://github.com/tuusuario/churn-prediction
+### 🔹 accidentes-trafico-madrid-ml
+Proyecto de ciencia de datos de principio a fin con datos abiertos del Ayuntamiento de Madrid: 
+ETL, comparación de modelos (XGBoost, LightGBM, CatBoost, Random Forest, MLP), interpretabilidad con SHAP y análisis de equidad.
+Python · scikit-learn · XGBoost · PyTorch · SHAP
 
----
-
-### 🔹 Forecasting de Demanda
-Modelo de series temporales para previsión mensual de ventas.  
-- Comparativa ARIMA vs modelos ML  
-- Reducción del error MAE en 18%  
-👉 https://github.com/tuusuario/demand-forecast
-
----
-
-### 🔹 Análisis Exploratorio de Datos (EDA)
-Análisis completo de dataset real con insights accionables.  
-- Limpieza y tratamiento de outliers  
-- Visualización avanzada  
-👉 https://github.com/tuusuario/eda-project
-
----
-
-## 📊 Professional Approach
-
-- Translating business requirements into analytical solutions.
-- Combining technical analysis with practical business understanding.
-- Focusing on data quality, interpretability and measurable outcomes.
-- Building structured, reproducible and well-documented projects.
+👉 https://github.com/Lauracf-py/accidentes-trafico-madrid-ml
 
 ---
 
